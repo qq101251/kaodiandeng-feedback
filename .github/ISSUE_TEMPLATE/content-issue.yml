@@ -1,0 +1,45 @@
+name: 题库与课程内容纠错 / 新课需求
+description: 反馈题目错漏、答案有误、资料异常，或提报缺少的考试与新课上架需求
+title: "【题库内容】"
+labels:
+  - "【题库内容】"
+  - "已收到待核实"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **公开提醒**：本页面公开可见，请勿直接上传完整题库文件或买家隐私截图。
+  - type: dropdown
+    id: content_type
+    attributes:
+      label: 属于哪类内容问题？
+      options:
+        - 题目错漏 / 答案或解析有误
+        - 资料文档打不开或内容不对
+        - 缺少某考试 / 新课上架需求
+        - 课程名称、分类或展示信息有误
+        - 其他内容问题
+    validations:
+      required: true
+  - type: input
+    id: course_name
+    attributes:
+      label: 涉及的考试 / 课程名称
+      placeholder: 例如：2026 某省公务员 / 某市事业单位综合应用能力
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 具体情况说明
+      description: 如果是纠错，请尽量写清试卷名、题干关键词或错在哪；如果是新课需求，请写明考试全称、地区和紧迫程度。
+      placeholder: 请描述具体错漏点或新课需求……
+    validations:
+      required: true
+  - type: input
+    id: reporter
+    attributes:
+      label: 你的称呼 / 身份（选填）
+      placeholder: 例如：合伙人 / 代理-某某
+    validations:
+      required: false

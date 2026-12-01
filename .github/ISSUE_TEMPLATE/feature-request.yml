@@ -1,0 +1,38 @@
+name: 功能建议与体验优化
+description: 提出新功能想法、卖货/分销提效建议或界面体验改进意见
+title: "【功能建议】"
+labels:
+  - "【功能建议】"
+  - "已收到待核实"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **公开提醒**：本页面公开可见，请勿填写内部结算数字、客户联系方式等敏感信息。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及哪个端？
+      options:
+        - 微信小程序（学员端）
+        - 分销端 / 代理后台
+        - 网页版
+        - 发货 / 运营工具
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望增加或改进什么？
+      description: 建议写清两件事：① 现在用起来哪里不顺手/卡在哪；② 如果加上这个功能，能帮你省什么事或怎么提升体验。
+      placeholder: 请写下你的场景和建议……
+    validations:
+      required: true
+  - type: input
+    id: reporter
+    attributes:
+      label: 你的称呼 / 身份（选填）
+      placeholder: 例如：合伙人 / 代理-某某
+    validations:
+      required: false

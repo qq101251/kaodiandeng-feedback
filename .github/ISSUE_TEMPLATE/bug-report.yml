@@ -1,0 +1,47 @@
+name: 问题报错（Bug 反馈）
+description: 反馈页面报错、功能异常、跳转出错、发货或激活码异常等问题
+title: "【Bug】"
+labels:
+  - "【Bug】"
+  - "已收到待核实"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **公开提醒**：本页面公开可见，**切勿**粘贴买家手机号/微信号、未核销激活码、密码或未打码订单截图。涉及隐私请微信私发。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 发生在哪个端？
+      options:
+        - 微信小程序（学员端）
+        - 分销端 / 代理后台
+        - 网页版
+        - 发货 / 激活码流程
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 遇到了什么问题？
+      description: 尽量写清：在哪个页面/哪门课、做了什么操作、实际看到了什么异常、本来预期应该怎样。
+      placeholder: 例如：小程序进入「XX省事业单位」课程，点击继续刷题后跳回了第 1 题……
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或补充说明（选填）
+      description: 可直接把打码后的截图粘贴或拖进框里；如果是手机端问题，顺手写一下手机型号（苹果/安卓）更好排查。
+      placeholder: 直接 Ctrl+V 粘贴截图，或补充发生时间、出现频率（必现 / 偶现）
+    validations:
+      required: false
+  - type: input
+    id: reporter
+    attributes:
+      label: 你的称呼 / 身份（选填）
+      description: 方便我们修好后第一时间找你核对确认。
+      placeholder: 例如：合伙人 / 代理-某某
+    validations:
+      required: false
